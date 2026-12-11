@@ -1,0 +1,12 @@
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/.dockerignore
+!/.gitattributes
+!/.github/
+/.github/*
+!/.github/workflows/
+!/.gitignore
+!/Dockerfile
+!/DSProj.c
+!/README.md
+!/scripts/
